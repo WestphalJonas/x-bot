@@ -1,5 +1,12 @@
 # X Bot
 
+> [!WARNING]
+> **This repository is archived and no longer maintained.**
+> It is read-only (no issues or PRs) and reflects the state as of February 2026.
+
+> [!CAUTION]
+> **For educational purposes only. Use at your own risk, no warranty.** The bot logs in to X with an account password via Selenium (incl. stealth) and scrapes content. This likely violates X's Terms of Service and can get your account suspended.
+
 Autonomous Twitter/X bot built with Python, Selenium, LangChain/LangGraph, ChromaDB memory, and a FastAPI dashboard (`Jinja2 + HTMX + Alpine.js + Tailwind CSS`).
 
 ## What It Does
@@ -70,6 +77,9 @@ uv run python -c "from argon2 import PasswordHasher; print(PasswordHasher().hash
 ```
 
 Use the generated hash as `AUTH_PASSWORD_HASH` in `config/.env`.
+
+> [!IMPORTANT]
+> Never commit `config/.env`, `config/cookie.json` or `data/`. They contain credentials, session cookies and runtime data and are excluded via `.gitignore`.
 
 ## Configuration
 
@@ -183,6 +193,10 @@ uv run pytest tests/test_evaluation.py -v
 - `logs/`: runtime logs
 - `config/cookie.json`: persisted X login cookies
 
-## Roadmap
+## Project Status
 
-Current status and planned work are documented in `ROADMAP.md`.
+This project is archived. `ROADMAP.md` shows the state at the time of archival (Phase 4: Web Dashboard & Analytics). Planned items listed there will not be implemented.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
